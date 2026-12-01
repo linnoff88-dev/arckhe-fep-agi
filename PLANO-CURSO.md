@@ -3,7 +3,7 @@
 > **Tese do curso:** o prompt nêo morreu. Ele deixou de ser o programa inteiro e virou o briefing.
 > **Frase-âncora do curso:** *Antes você promptava a tarefa. Agora você orienta o agente.*
 
-**Status (2026-09-07):** curso escrito, publicado em https://linnoff88-dev.github.io/ e catalogado no portal. O usuário aprovou a intençêo e as 9 aulas e pediu para seguir sem responder o Passo 0; as respostas de descoberta foram **derivadas** deste plano e registradas no comentário do `<head>` do `curso.html` (público, quatro profissões, tempo, plataforma neutra), onde podem ser vetadas ou ajustadas. Os itens marcados `[pendente]` na §3 e as decisões da §7 foram resolvidos dessa forma.
+**Status (2026-09-07):** curso escrito, publicado em https://linnoff88-dev.github.io/arckhe-fep-agi/ e catalogado no portal. O usuário aprovou a intençêo e as 9 aulas e pediu para seguir sem responder o Passo 0; as respostas de descoberta foram **derivadas** deste plano e registradas no comentário do `<head>` do `curso.html` (público, quatro profissões, tempo, plataforma neutra), onde podem ser vetadas ou ajustadas. Os itens marcados `[pendente]` na §3 e as decisões da §7 foram resolvidos dessa forma.
 
 ---
 

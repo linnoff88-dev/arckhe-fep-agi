@@ -1,26 +1,13 @@
-# FEP ê¢â â AGI: do prompt êÂ  intenêÂ§êÂ£o
+# FEP → AGI: do prompt à intenção
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Curso ARCKHÉ AI (formato v5, público 40+ não-programador) que amarra a evolução dos cursos de prompt do ARCKHÉ AI numa trilha só: da era do prompt (FEP) ao contexto (FEP2), à skill, à intenção (Arquitetura de Intenção), ao agente e à orquestração (Super-Agentes), até a virada de setembro de 2026.
 
+**Tese:** o prompt não morreu. Deixou de ser o trabalho inteiro e passou a ser o briefing. Antes você promptava a tarefa; agora você orienta o agente.
 
-Curso ARCKHê AI PRO (formato v5, pêÂºblico 40+ nêÂ£o-programador) que amarra a evoluêÂ§êÂ£o dos cursos de prompt do ARCKHê numa trilha sêÂ³: da era do prompt (FEP) ao contexto (FEP2), êÂ  skill, êÂ  intenêÂ§êÂ£o (Arquitetura de IntenêÂ§êÂ£o), ao agente e êÂ  orquestraêÂ§êÂ£o (Super-Agentes), atêÂ© a virada de setembro de 2026.
+- `landing.html` — página de entrada
+- `curso.html` — trilha única, 9 aulas (página única, roteamento por hash)
+- `assets/` — motor `curso.js` + `aula.css` (formato-curso-v5)
+- `capa/capa.png` — capa oficial 1280×720
+- `PLANO-CURSO.md` — plano aprovado antes da escrita
 
-**Tese:** o prompt nêÂ£o morreu. Deixou de ser o trabalho inteiro e passou a ser o briefing. Antes vocêÂª promptava a tarefa; agora vocêÂª orienta o agente.
-
-- `landing.html` ê¢â¬â pêÂ¡gina de entrada
-- `curso.html` ê¢â¬â trilha êÂºnica, 9 aulas (pêÂ¡gina êÂºnica, roteamento por hash)
-- `assets/` ê¢â¬â motor `curso.js` + `aula.css` (formato-curso-v5)
-- `capa/capa.png` ê¢â¬â capa oficial 1280êâ720
-- `PLANO-CURSO.md` ê¢â¬â plano aprovado antes da escrita
-
-Publicado em https://linnoff88-dev.github.io/
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Publicado em https://linnoff88-dev.github.io/arckhe-fep-agi/FEP-AGI/
