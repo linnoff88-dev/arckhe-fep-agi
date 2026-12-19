@@ -10,4 +10,4 @@ Curso ARCKHÉ AI (formato v5, público 40+ não-programador) que amarra a evolu�
 - `capa/capa.png` — capa oficial 1280×720
 - `PLANO-CURSO.md` — plano aprovado antes da escrita
 
-Publicado em https://linnoff88-dev.github.io/arckhe-fep-agi/FEP-AGI/
+Publicado em https://linnoff88-dev.github.io/arckhe-fep-agi/guia/FEP-AGI/
